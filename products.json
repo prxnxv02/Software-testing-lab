@@ -1,0 +1,144 @@
+[
+  {
+    "pk": 14,
+    "name": "Apple MacBook Air M2",
+    "description": "13.6-inch Retina display with Apple M2 chip, lightweight and powerful.",
+    "price": 1199.00,
+    "image": "https://m.media-amazon.com/images/I/71jG+e7roXL._AC_UF1000,1000_QL80_.jpg"
+  },
+  {
+    "pk": 15,
+    "name": "Sony WH-1000XM5 Headphones",
+    "description": "Industry-leading noise cancelling over-ear headphones.",
+    "price": 399.99,
+    "image": "https://m.media-amazon.com/images/I/61vXQxQmX6L._AC_UF1000,1000_QL80_.jpg"
+  },
+  {
+    "pk": 16,
+    "name": "Canon EOS R50 Mirrorless Camera",
+    "description": "Compact APS-C mirrorless camera perfect for creators.",
+    "price": 679.00,
+    "image": ""
+  },
+  {
+    "pk": 17,
+    "name": "Apple Watch Series 9",
+    "description": "Advanced smartwatch with health and fitness tracking.",
+    "price": 399.00,
+    "image": "https://m.media-amazon.com/images/I/71ZKc9Um1PL._AC_UF1000,1000_QL80_.jpg"
+  },
+  {
+    "pk": 18,
+    "name": "Samsung 55\" QLED Smart TV",
+    "description": "4K UHD QLED with HDR and Smart Hub functionality.",
+    "price": 799.99,
+    "image": ""
+  },
+  {
+    "pk": 19,
+    "name": "Dell Inspiron 15 Laptop",
+    "description": "15.6-inch laptop with Intel i5, 16GB RAM, 512GB SSD.",
+    "price": 649.00,
+    "image": "https://m.media-amazon.com/images/I/71w8hZ5Gk-L._AC_UF1000,1000_QL80_.jpg"
+  },
+  {
+    "pk": 20,
+    "name": "Logitech MX Master 3S",
+    "description": "Ergonomic wireless mouse with ultra-fast scrolling.",
+    "price": 99.99,
+    "image": "https://m.media-amazon.com/images/I/61OdwNZ3xLL._AC_UF1000,1000_QL80_.jpg"
+  },
+  {
+    "pk": 21,
+    "name": "Mi Smart Air Fryer 3.5L",
+    "description": "Oil-free cooking with smart app control.",
+    "price": 89.99,
+    "image": "https://m.media-amazon.com/images/I/61oxehyppzL._AC_UF1000,1000_QL80_.jpg"
+  },
+  {
+    "pk": 22,
+    "name": "boAt Airdopes 141",
+    "description": "TWS earbuds with long battery and ENx tech.",
+    "price": 29.99,
+    "image": "https://m.media-amazon.com/images/I/51HBom8xz7L._AC_UF1000,1000_QL80_.jpg"
+  },
+  {
+    "pk": 23,
+    "name": "HP DeskJet 2331 All-in-One Printer",
+    "description": "Print, scan, and copy with compact design.",
+    "price": 49.99,
+    "image": "https://m.media-amazon.com/images/I/61PQ1cVXZ8L._AC_UF1000,1000_QL80_.jpg"
+  },
+  {
+    "pk": 24,
+    "name": "Fitbit Charge 6",
+    "description": "Advanced fitness tracker with heart rate, GPS, and Google Maps.",
+    "price": 159.95,
+    "image": "https://m.media-amazon.com/images/I/61d+2lUuY0L._AC_UF1000,1000_QL80_.jpg"
+  },
+  {
+    "pk": 25,
+    "name": "Echo Dot (5th Gen)",
+    "description": "Smart speaker with Alexa and improved bass.",
+    "price": 49.99,
+    "image": "https://m.media-amazon.com/images/I/61u48FEs1eL._AC_UF1000,1000_QL80_.jpg"
+  },
+  {
+    "pk": 26,
+    "name": "Philips Hue Smart Bulb",
+    "description": "Color-changing LED smart bulb with app and voice control.",
+    "price": 34.99,
+    "image": "https://m.media-amazon.com/images/I/41Fx3sF2eWL._AC_UF1000,1000_QL80_.jpg"
+  },
+  {
+    "pk": 27,
+    "name": "Prestige Electric Kettle",
+    "description": "1.5L stainless steel body with auto shut-off.",
+    "price": 24.99,
+    "image": "https://m.media-amazon.com/images/I/61D-KQa+jCL._AC_UF1000,1000_QL80_.jpg"
+  },
+  {
+    "pk": 28,
+    "name": "Nike Revolution 6 Running Shoes",
+    "description": "Men’s lightweight, breathable running shoes.",
+    "price": 65.00,
+    "image": "https://m.media-amazon.com/images/I/61vE6f8HLvL._AC_UF1000,1000_QL80_.jpg"
+  },
+  {
+    "pk": 29,
+    "name": "Wildcraft Hypadura Backpack",
+    "description": "35L waterproof travel backpack with laptop sleeve.",
+    "price": 39.99,
+    "image": "https://m.media-amazon.com/images/I/91AivDmv5ML._AC_UF1000,1000_QL80_.jpg"
+  },
+  {
+    "pk": 30,
+    "name": "Samsung Galaxy Tab S9",
+    "description": "11-inch AMOLED tablet with S Pen and Snapdragon 8 Gen 2.",
+    "price": 799.99,
+    "image": "https://m.media-amazon.com/images/I/61Lxf-1QYaL._AC_UF1000,1000_QL80_.jpg"
+  },
+  {
+    "pk": 31,
+    "name": "TP-Link WiFi 6 Router (AX1800)",
+    "description": "Next-gen router with faster speed and wider coverage.",
+    "price": 99.99,
+    "image": "https://m.media-amazon.com/images/I/61k63tYQGGL._AC_UF1000,1000_QL80_.jpg"
+  },
+  {
+    "pk": 32,
+    "name": "Casio FX-991ES Plus Scientific Calculator",
+    "description": "For engineering, science and mathematics students.",
+    "price": 17.99,
+    "image": "https://m.media-amazon.com/images/I/71zPJ+bnVjL._AC_UF1000,1000_QL80_.jpg"
+  },
+  {
+    "pk": 33,
+    "name": "Lifelong Air Bike Exercise Machine",
+    "description": "Stationary bike with adjustable resistance and monitor.",
+    "price": 139.99,
+    "image": "https://m.media-amazon.com/images/I/71NHTJItjEL._AC_UF1000,1000_QL80_.jpg"
+  }
+]
+
+
